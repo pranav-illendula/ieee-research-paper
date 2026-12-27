@@ -2,7 +2,16 @@
 
 A coding-agent skill for transforming an existing software, AI, ML, deep-learning, computer-vision, NLP, GenAI, data-science, or engineering repository into an evidence-backed IEEE conference research paper.
 
-> Status: Repository setup in progress. Detailed workflows and automation will be added incrementally.
+## Features
+
+- Complete nine-stage and targeted research workflows
+- Evidence classification and claim traceability
+- Generic and target-conference IEEE conference formatting
+- Author and conference metadata collection
+- Literature review and IEEE numbered BibTeX citations
+- Resumable project state
+- Optional local inventory and validation scripts
+- Original-repository preservation
 
 ## Scope
 
@@ -40,3 +49,19 @@ If the CLI requires a skill-specific path, use the verified path documented in `
 ## Development
 
 The implementation will proceed in reviewable phases. After each phase, changes will be inspected and tested before they are committed and pushed.
+
+## Usage
+
+Use the skill in complete mode:
+
+```text
+Analyze /path/to/project and create an IEEE conference research paper.
+```
+
+Use targeted mode:
+
+```text
+Map the methodology claims in /path/to/project to source evidence.
+```
+
+The skill creates generated files in a user-selected `research-output/project-name/` workspace. It never overwrites or modifies the original project.
