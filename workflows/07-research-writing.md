@@ -21,3 +21,14 @@ Generate:
 - `07-draft/figures/`
 
 Do not use marketing language, exaggerated novelty claims, baseline comparisons, or unsupported performance claims.
+
+## Section-by-Section Writing
+
+Before writing a section:
+
+1. Read its evidence matrix rows.
+2. Confirm source locations.
+3. Mark missing and contradictory claims.
+4. Draft only supported text.
+5. Add citations only when source verification is complete.
+6. Run consistency checks after drafting.

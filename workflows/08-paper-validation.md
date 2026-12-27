@@ -51,3 +51,5 @@ Detect technical, citation, writing, formatting, build, and integrity issues bef
 - No unsupported publication-readiness claims
 
 Generate `08-validation/validation-report.md` with passed checks, warnings, and unresolved issues.
+
+Use `references/quality-checklist.md` as the validation checklist. Report passed checks separately from unresolved warnings.
