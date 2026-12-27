@@ -5,10 +5,10 @@
 Request repository analysis and a complete conference paper:
 
 ```text
-Analyze /path/to/project and create an evidence-backed IEEE conference paper in research-output/my-project.
+Analyze /path/to/project and create an evidence-backed IEEE conference paper.
 ```
 
-The workflow stops at approval checkpoints and stores intermediate files for resume.
+The skill hard-codes the output location as `/path/to/project/ieee-research-paper/`. It stores all reports, evidence, state, scripts, LaTeX, and final files there. The workflow stops at approval checkpoints and stores intermediate files for resume. Original files outside this generated-output folder remain untouched.
 
 ## Targeted Assistance
 

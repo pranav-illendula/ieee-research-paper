@@ -14,7 +14,7 @@ Analyze the actual project repository and create a technically accurate IEEE con
 - Never fabricate implementation details, authors, affiliations, datasets, experiments, metrics, results, citations, DOI values, or novel contributions.
 - Use evidence classifications: `VERIFIED`, `USER-PROVIDED`, `INFERRED`, `MISSING`, and `CONTRADICTORY`.
 - Source code is primary evidence. A README, filename, or repository name is not proof of behavior or performance.
-- Preserve the original project. Store generated paper files outside the source repository in a separate output directory.
+- Preserve source files. Store all generated research artifacts inside the analyzed repository at `<repository-root>/ieee-research-paper/`. Do not write generated artifacts elsewhere unless the user explicitly requests another location.
 - Ask before overwriting existing generated output.
 - Never execute arbitrary project scripts or install project dependencies without permission.
 - Never upload source code or private files to external services without explicit approval.
@@ -76,21 +76,31 @@ Every significant technical claim must connect to an original source file and ex
 
 ## Output Directory
 
-Never generate paper output inside this skill directory. Use a separate user-selected workspace location:
+For a repository such as `SATLAS-SR`, create and use this fixed output directory:
 
 ```text
-research-output/
-└── project-name/
-    ├── 01-analysis/
-    ├── 02-scaffold/
-    ├── 03-author-details/
-    ├── 04-evidence/
-    ├── 05-gap-analysis/
-    ├── 06-literature/
-    ├── 07-draft/
-    ├── 08-validation/
-    └── 09-final/
+SATLAS-SR/
+└── ieee-research-paper/
 ```
+
+All generated reports, evidence files, scripts, state, LaTeX, figures, and final deliverables belong under that folder. Do not modify original project files outside it. If the folder already exists, inspect and preserve its contents; ask before replacing or overwriting any existing generated files.
+
+Create the following structure inside `<repository-root>/ieee-research-paper/`:
+
+```text
+ieee-research-paper/
+├── 01-analysis/
+├── 02-scaffold/
+├── 03-author-details/
+├── 04-evidence/
+├── 05-gap-analysis/
+├── 06-literature/
+├── 07-draft/
+├── 08-validation/
+└── 09-final/
+```
+
+The skill's own installed files and templates must remain separate from this project output folder.
 
 ## Stage Completion
 

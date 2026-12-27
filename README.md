@@ -64,4 +64,4 @@ Use targeted mode:
 Map the methodology claims in /path/to/project to source evidence.
 ```
 
-The skill creates generated files in a user-selected `research-output/project-name/` workspace. It never overwrites or modifies the original project.
+All generated files go inside `<source-repository>/ieee-research-paper/` (for example, `SATLAS-SR/ieee-research-paper/`). Source files outside that folder are preserved. Existing generated files are not overwritten without approval.

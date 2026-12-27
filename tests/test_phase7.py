@@ -33,6 +33,12 @@ class Phase7Tests(unittest.TestCase):
         }
         self.assertEqual(required, {path.name for path in evidence.glob("*.md")})
 
+    def test_skill_fixes_output_folder_inside_source_repository(self):
+        skill = (ROOT / "SKILL.md").read_text(encoding="utf-8")
+        self.assertIn("<repository-root>/ieee-research-paper/", skill)
+        self.assertIn("SATLAS-SR", skill)
+        self.assertIn("└── ieee-research-paper/", skill)
+
     def test_scripts_support_command_line_help(self):
         scripts = [
             "repository_inventory.py", "evidence_indexer.py",

@@ -7,9 +7,9 @@
 - `templates/`: report and LaTeX output templates
 - `schemas/`: machine-readable state and evidence definitions
 - `scripts/`: optional local helper commands
-- `research-output/project-name/`: default generated-output workspace structure
+- `<source-repository>/ieee-research-paper/`: fixed generated-output directory inside the analyzed project
 
-The `04-evidence/` package is the traceability boundary:
+The output directory contains the nine numbered workflow folders. The `04-evidence/` package is the traceability boundary:
 
 ```text
 source-catalog
