@@ -85,7 +85,7 @@ Every significant technical claim must connect to an original source file and ex
 
 ## Output Directory
 
-For a repository namesd as `source-repo`, create and use this fixed output directory:
+For a repository named as `source-repo`, create and use this fixed output directory:
 
 ```text
 source-repo/
