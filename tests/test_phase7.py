@@ -36,7 +36,7 @@ class Phase7Tests(unittest.TestCase):
     def test_skill_fixes_output_folder_inside_source_repository(self):
         skill = (ROOT / "SKILL.md").read_text(encoding="utf-8")
         self.assertIn("<repository-root>/ieee-research-paper/", skill)
-        self.assertIn("SATLAS-SR", skill)
+        self.assertIn("source-repo/", skill)
         self.assertIn("└── ieee-research-paper/", skill)
 
     def test_skill_defines_external_browser_usage(self):
