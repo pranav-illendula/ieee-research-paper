@@ -45,7 +45,7 @@ class Phase6Tests(unittest.TestCase):
         self.assertIn("remove author names and affiliations", latex.lower())
 
     def test_synthetic_log_is_not_copied_as_verified_real_result(self):
-        log = (FIXTURES / "ai-ml-project" / "results" / "synthetic-results.log").read_text(encoding="utf-8")
+        log = (FIXTURES / "ai-ml-project" / "results" / "synthetic-results.txt").read_text(encoding="utf-8")
         self.assertIn("accuracy=0.75", log)
         self.assertIn("synthetic", log.lower())
 

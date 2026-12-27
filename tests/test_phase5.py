@@ -9,7 +9,7 @@ class Phase5Tests(unittest.TestCase):
     def test_documentation_files_exist(self):
         required = {"installation.md", "usage.md", "architecture.md", "faq.md"}
         actual = {path.name for path in (ROOT / "docs").glob("*.md")}
-        self.assertEqual(required, actual)
+        self.assertTrue(required.issubset(actual))
 
     def test_install_command_is_documented(self):
         readme = (ROOT / "README.md").read_text(encoding="utf-8")

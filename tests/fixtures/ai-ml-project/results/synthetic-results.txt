@@ -1,0 +1,4 @@
+[synthetic]
+accuracy=0.75
+precision=0.70
+recall=0.72
