@@ -36,12 +36,21 @@ A coding-agent skill for transforming an existing software, AI, ML, deep-learnin
 
 Generated research output is never stored in this skill directory.
 
+
 ## Installation
 
 Verify the current official Skills CLI documentation before relying on a single command. The expected command for this repository is:
 
+**Install in the current project:**
+
 ```bash
-npx skills add pranav-illendula/ieee-research-paper
+npx skills add pranav-illendula/ieee-research-paper --skill ieee-research-paper -y
+```
+
+**Install globally (user-wide):**
+
+```bash
+npx skills add pranav-illendula/ieee-research-paper --skill ieee-research-paper -g -y
 ```
 
 If the CLI requires a skill-specific path, use the verified path documented in `docs/installation.md` when that guide is available.
