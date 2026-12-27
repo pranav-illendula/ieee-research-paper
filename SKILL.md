@@ -61,6 +61,19 @@ Track:
 
 Revalidate earlier evidence if source files change. Resume from the last incomplete stage without repeating completed work unnecessarily.
 
+## Claim Traceability
+
+In the `04-evidence/` stage, maintain:
+
+- `evidence-matrix.md`
+- `source-catalog.md`
+- `claim-traceability.md`
+- `experiment-evidence.md`
+- `dataset-evidence.md`
+- `evidence-summary.md`
+
+Every significant technical claim must connect to an original source file and exact location. A claim with no direct evidence must be classified or excluded rather than silently promoted to verified.
+
 ## Output Directory
 
 Never generate paper output inside this skill directory. Use a separate user-selected workspace location:

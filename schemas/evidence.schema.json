@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "evidence.schema.json",
+  "title": "Technical Evidence",
+  "type": "object",
+  "required": ["claim", "source_file", "evidence_location", "evidence_type", "paper_section", "status"],
+  "properties": {
+    "claim": {"type": "string", "minLength": 1},
+    "source_file": {"type": "string", "minLength": 1},
+    "evidence_location": {"type": "string", "minLength": 1},
+    "evidence_type": {"type": "string", "enum": ["code", "dataset", "experiment", "documentation", "user_input"]},
+    "paper_section": {"type": "string", "minLength": 1},
+    "status": {"type": "string", "enum": ["VERIFIED", "USER-PROVIDED", "INFERRED", "MISSING", "CONTRADICTORY"]},
+    "notes": {"type": "string"}
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "paper-metadata.schema.json",
+  "title": "IEEE Conference Paper Metadata",
+  "type": "object",
+  "required": ["title", "conference", "submission_mode"],
+  "properties": {
+    "title": {"type": "string", "minLength": 1},
+    "conference": {"type": "string", "minLength": 1},
+    "conference_year": {"type": ["integer", "null"], "minimum": 1900},
+    "template_url": {"type": ["string", "null"]},
+    "page_limit": {"type": ["integer", "null"], "minimum": 1},
+    "submission_mode": {"type": "string", "enum": ["regular", "double-blind", "unspecified"]},
+    "output_format": {"type": "string", "enum": ["latex", "pdf", "unspecified"]}
+  },
+  "additionalProperties": false
+}

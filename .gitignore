@@ -6,8 +6,7 @@ __pycache__/
 .venv/
 venv/
 
-# Research output and build artifacts
-research-output/
+# LaTeX build artifacts
 *.aux
 *.bbl
 *.bcf

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "project-state.schema.json",
+  "title": "Research Project State",
+  "type": "object",
+  "required": ["project_name", "current_stage", "completed_stages", "timestamps", "workflow_version"],
+  "properties": {
+    "project_name": {"type": "string", "minLength": 1},
+    "source_repository": {"type": "string"},
+    "output_directory": {"type": "string"},
+    "current_stage": {"type": "string", "enum": ["repository_analysis", "paper_scaffold", "author_information", "evidence_mapping", "gap_analysis", "literature_review", "research_writing", "paper_validation", "final_presentation", "complete"]},
+    "completed_stages": {"type": "array", "items": {"type": "string"}},
+    "author_information_confirmed": {"type": "boolean"},
+    "outline_approved": {"type": "boolean"},
+    "evidence_mapping_completed": {"type": "boolean"},
+    "literature_review_completed": {"type": "boolean"},
+    "unresolved_gaps": {"type": "integer", "minimum": 0},
+    "workflow_version": {"type": "string", "minLength": 1},
+    "timestamps": {"type": "object", "required": ["created", "updated"], "properties": {"created": {"type": "string"}, "updated": {"type": "string"}}, "additionalProperties": true}
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "section-status.schema.json",
+  "title": "Paper Section Status",
+  "type": "object",
+  "required": ["section", "status"],
+  "properties": {
+    "section": {"type": "string", "minLength": 1},
+    "status": {"type": "string", "enum": ["not_started", "drafting", "evidence_review", "validation", "approved", "not_applicable"]},
+    "evidence_status": {"type": "string", "enum": ["complete", "partial", "missing", "not_applicable"]},
+    "approved": {"type": "boolean"},
+    "notes": {"type": "string"}
+  },
+  "additionalProperties": false
+}
