@@ -26,3 +26,25 @@ At minimum, verify:
 - Double-blind anonymization requirements
 
 If official conference materials are unavailable, state that no official template could be verified and use generic IEEE conference conventions.
+
+## Verified Reference Sources
+
+- IEEE Author Center: <https://ieeeauthorcenter.ieee.org/>
+- IEEE conference publishing and template information: <https://www.ieee.org/conferences/publishing/templates.html>
+- IEEEtran package documentation on CTAN: <https://ctan.org/pkg/ieeetran>
+- IEEEtran HOWTO: <https://mirrors.ctan.org/macros/latex/contrib/IEEEtran/IEEEtran_HOWTO.pdf>
+
+Use the exact conference template and instructions supplied by the target venue before generic IEEEtran conventions.
+
+## Author Block
+
+Collect and format author information only after it is provided. A regular submission author block normally identifies:
+
+- author name
+- department
+- institution or organization
+- city and country
+- email address when required
+- corresponding author when applicable
+
+For double-blind submission, omit author names, affiliations, acknowledgments, and other identifying metadata unless the target venue explicitly permits or requires them. Never derive the author block from repository ownership or GitHub usernames.
