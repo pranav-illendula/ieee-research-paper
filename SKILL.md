@@ -21,6 +21,15 @@ Analyze the actual project repository and create a technically accurate IEEE con
 - Treat target-conference instructions as authoritative. When none is provided, identify the output as a generic IEEE conference format.
 - A successful LaTeX build does not guarantee technical or research quality.
 
+## External Research and Browser Capabilities
+
+- Use available web or browser capabilities when official IEEE conference templates, target-conference instructions, scholarly sources, publication metadata, or DOI information must be verified.
+- Prefer official IEEE or conference sources for formatting requirements and publication metadata. Prefer peer-reviewed bibliographic databases for literature verification.
+- Ask for approval before using an external browser or literature service if the interaction may transmit project names, repository details, source code, or other private project information.
+- Do not upload source-code files or private repository content to external services.
+- If browser or external-web access is unavailable, state which sources could not be verified, continue only with locally available evidence, and mark unresolved bibliography or formatting items explicitly.
+- Never claim that an official template or citation was verified unless the verification source was actually available and checked.
+
 ## Operating Modes
 
 ### Complete Research Workflow

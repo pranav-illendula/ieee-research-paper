@@ -39,6 +39,12 @@ class Phase7Tests(unittest.TestCase):
         self.assertIn("SATLAS-SR", skill)
         self.assertIn("└── ieee-research-paper/", skill)
 
+    def test_skill_defines_external_browser_usage(self):
+        skill = (ROOT / "SKILL.md").read_text(encoding="utf-8")
+        self.assertIn("External Research and Browser Capabilities", skill)
+        self.assertIn("Ask for approval", skill)
+        self.assertIn("Do not upload source-code files", skill)
+
     def test_scripts_support_command_line_help(self):
         scripts = [
             "repository_inventory.py", "evidence_indexer.py",
